@@ -30,6 +30,8 @@ Some of these notebooks are hosted in external Google Cloud repositories.
 - [Graph QA Chain](https://github.com/googleapis/langchain-google-spanner-python/blob/main/docs/graph_qa_chain.ipynb): Sample notebook using LangChain to query a graph through natural language.
 - [Using Graph RAG with Spanner Graph](https://github.com/googleapis/langchain-google-spanner-python/blob/main/docs/graph_rag.ipynb)
 
+## Gists
+- [PageRank and Weekly Connected Components for SRE](https://gist.github.com/Lsubatin/ed0fed9621102df5d83db05aac2a98ff)
 
 ## Code of Conduct
 Please review the [Code of Conduct](docs/code-of-conduct.md).
